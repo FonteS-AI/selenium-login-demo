@@ -23,11 +23,14 @@ Demonstrar a automação de tarefas no navegador de forma clara e eficiente, ser
 - Google Chrome / Chromium
 - Virtualenv (opcional, mas recomendado)
 
-## 📹 Demonstração
+## 🎥 Demonstração
 
-Confira abaixo o vídeo de execução do projeto:
+<video src="assets/selenium-demo.mp4" controls width="720">
+Seu navegador não suporta vídeo embutido. Baixe aqui:
+</video>
 
-![Demonstração](demo/demo.mp4)
+[Baixar o vídeo](assets/selenium-demo.mp4)
+
 
 > Caso o vídeo não carregue no GitHub, baixe o arquivo `demo.mp4` na pasta `demo` para visualizar localmente.
 
