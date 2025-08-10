@@ -1,0 +1,25 @@
+# Ambiente virtual
+.venv/
+env/
+
+# Cache e arquivos compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# VS Code configs
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Credenciais e configs locais
+.env
+
+# Arquivos temporários
+*.tmp
